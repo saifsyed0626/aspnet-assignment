@@ -1,0 +1,19 @@
+﻿@page
+@model IndexModel
+@{
+    ViewData["Title"] = "Home page";
+}
+
+<div class="text-center">
+    <h1 id="Favorite_Song" class="display-4 green-text" onmouseover="newColor()" onmouseout="oldColor()">My Favorite Song</h1>
+    <p>Learn about <a href="https://docs.microsoft.com/aspnet/core">building Web apps with ASP.NET Core</a>.</p>
+</div>
+
+<div style="text-align:center;">
+    <h1>My Favorite Song</h1>
+
+    <div class="video-container">
+        <iframe 
+             width="714" height="535" src="https://www.youtube.com/embed/xFYQQPAOz7Y?list=RDxFYQQPAOz7Y" title="Eminem - Lose Yourself" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" referrerpolicy="strict-origin-when-cross-origin" allowfullscreen></iframe>
+    </div>
+</div>
